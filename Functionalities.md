@@ -16,13 +16,16 @@
 ** AnswerOptions - done
 ** ValueSets - to do
 
-# Process
+## Process
 Translation works thus:
 
 * check that the resource has a main language
 * Check anything that has a translation extension.
-For each translation language found,
-* Copy the content of that translation extension and the language to a 
+
+For each translation language found,  
+* Copy the content of that translation extension and the language to a file like below - at the end, one file per target language
+
+
 
 ```xml
 <?xml version='1.0' encoding='utf-8'?>
@@ -42,18 +45,24 @@ The following is an example for Belgian French
           <target xml:lang="fr-be">Hurrah, tu es là. Ça fait une bonne journée - profite des renseignements suivants !</target>
       </trans-unit>
 
-<!-- 
-Optonally, we can - later - define status of translation e.g.
-          <target state="needs-translation" xml:lang="%TARGET_LANG%">%TRANSLATED_TEXT_OR_EMPTY_IF_NOT_YET_THERE%</target>
--->
-
-
-
     </body>
   </file>
 </xliff>
 
 ```
+
+Later, we can define status of translation which is like this:
+
+          <target state="needs-translation" xml:lang="%TARGET_LANG%">%TRANSLATED_TEXT_OR_EMPTY_IF_NOT_YET_THERE%</target>
+
+the values for status are 
+* translated, 
+* needs-translation, 
+* final
+
+It is also possible to use `approved="yes"`, which is the same as setting `state="final"` in the `<target>`
+
+[source: https://support.crowdin.com/file-formats/xliff/](https://support.crowdin.com/file-formats/xliff/)
 
 
 
