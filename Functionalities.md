@@ -2,11 +2,11 @@
 
 1. lhcforms - done, built in
 * Should add an option to save the json, instead of displaying
-1. jsoneditor - WIP
-* Basic conversion done in python
-* Need to convert to JS which runs on displaying the page -
-** convert the page's json to schema
-** pass that schema to the renderer
+1. jsoneditor - WIP  
+* Basic conversion done in python  
+* Need to convert to JS which runs on displaying the page -  
+  * convert the page's json to schema  
+  * pass that schema to the renderer  
 
 1. flutter - check with Tilo
 
