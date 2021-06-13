@@ -12,9 +12,9 @@
 
 # Translation
 * Example: AllergyIntolerance questionnaire has some translation
-** Labels - done
-** AnswerOptions - done
-** ValueSets - to do
+  * Labels - done
+  * AnswerOptions - done
+  * ValueSets - to do
 
 ## Process
 Translation works thus:
